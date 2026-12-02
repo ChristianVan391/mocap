@@ -222,7 +222,7 @@
 <body>
   <header class="app-header">
     <div class="app-title">Mo<span>Cap</span></div>
-    <div class="app-version">v1.0.1</div>
+    <div class="app-version">v1.0.2</div>
   </header>
 
   <div class="main-container">
@@ -1273,7 +1273,7 @@
       let previousWorldRots = null;
       let previousEuler = null;
       let previousRoot = null;
-      const SMOOTHING_FACTOR = 0.75;
+      const SMOOTHING_FACTOR = 0.4;
 
       return frames.map(wf => {
         const rotationData = computeRotationsForFrame(wf, restOffsets, previousWorldRots);
